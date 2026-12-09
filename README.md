@@ -8,21 +8,19 @@ Place the nine original Olist CSV files in `data/raw/`.
 
 ### 1. Executive Overview
 
-![Executive Overview](sql/docs/Screenshots/01_executive_overview.png.png)
+![Executive Overview](docs/Screenshots/01_executive_overview.png.png)
 
 ### 2. Sales & Product Performance
 
-![Sales Performance](sql/docs/Screenshots/02_sales_performance.png.png)
+![Sales Performance](docs/Screenshots/02_sales_performance.png.png)
 
 ### 3. Customer Analytics & RFM
 
-![Customer Analytics](sql/docs/Screenshots/03_customer_analytics.png.png)
+![Customer Analytics](docs/Screenshots/03_customer_analytics.png.png)
 
 ### 4. Operational Performance
 
-![Operational Performance](sql/docs/Screenshots/04_operational_performance.png.png)
-
-## Data Availability and Privacy
+![Operational Performance](docs/Screenshots/04_operational_performance.png.png)
 
 This project uses the Brazilian E-Commerce
 Public Dataset by Olist.
