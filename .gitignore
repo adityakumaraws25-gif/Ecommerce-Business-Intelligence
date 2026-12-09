@@ -1,0 +1,42 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Database credentials and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Temporary files
+*.log
+*.tmp
+~$*
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# VS Code settings
+.vscode/
+# Processed datasets
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/data_quality_report.csv
+# Customer-level data
+customer_order_analysis.csv
+
+# Power BI files containing imported data
+*.pbix
+# Excel report containing seller-level data
+excel/Ecommerce_Business_Report.xlsxs

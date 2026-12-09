@@ -1,0 +1,10 @@
+file_name,original_rows,final_rows,columns,duplicates_removed,missing_values_remaining,status
+olist_customers_dataset.csv,99441,99441,5,0,0,Success
+olist_geolocation_dataset.csv,1000163,738332,5,261831,0,Success
+olist_order_items_dataset.csv,112650,112650,7,0,0,Success
+olist_order_payments_dataset.csv,103886,103886,5,0,0,Success
+olist_order_reviews_dataset.csv,99224,99224,7,0,145932,Success
+olist_orders_dataset.csv,99441,99441,8,0,4908,Success
+olist_products_dataset.csv,32951,32951,9,0,2448,Success
+olist_sellers_dataset.csv,3095,3095,4,0,0,Success
+product_category_name_translation.csv,71,71,2,0,0,Success
