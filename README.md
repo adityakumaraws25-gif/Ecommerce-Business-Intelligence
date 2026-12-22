@@ -4,6 +4,35 @@ Project workspace for Python, MySQL, Excel, and Power BI analysis.
 
 Place the nine original Olist CSV files in `data/raw/`.
 
+## Live Interactive Dashboard
+
+[![Open Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)](https://ecommerce-intelligence-aditya.streamlit.app)
+
+**Live Website:** https://ecommerce-intelligence-aditya.streamlit.app
+
+Explore six interactive dashboard pages:
+
+- Executive Overview
+- Sales Analytics
+- Customer Analytics
+- Operational Performance
+- Business Insights
+- About Project
+
+### Project Highlights
+
+- 99,441 historical orders analyzed
+- 96,096 unique customers
+- R$13.22 million in delivered merchandise revenue
+- 97.02% delivery completion rate
+- Deployed on Streamlit Community Cloud using aggregated historical data
+- No database credentials required for visitors
+
+[View Public Dashboard Source Code](https://github.com/adityakumaraws25-gif/Ecommerce-Intelligence-Dashboard)
+
+---
+
+
 ## Dashboard Screenshots
 
 ### 1. Executive Overview
